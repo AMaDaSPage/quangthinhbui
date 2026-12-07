@@ -1,5 +1,24 @@
 [ 
   {
+    "title": "Overlapping Community Detection via Optimal Transport and Statistical Inference",
+    "authors": "",
+    "venue": "The 12th International Congress on Information and Communication Technology (ICICT 2027), United Kingdom",
+    "year": 2026,
+    "type": "conference",
+    "details": "",
+    "status": "",
+    "tag": ["Conference"],
+    "indexing": {
+      "scopus": true,
+      "wos": "",
+      "jcr_q": "",
+      "scopus_q": ""
+    },
+    "url": "",
+    "Author": "Ngoc-Nghia Tran, Gia-Huy Tran, Nguyen Minh Hai, Quang-Thinh Bui*",
+    "order": -15
+  },
+  {
     "title": "VeriMath: Human-in-the-Loop Generation and Verification of Curriculum-Aligned Mathematics Assessment Items",
     "authors": "Quy P. Nguyen, Duong Q. Nguyen, Dinh P. T. Nguyen, Truong-Giang T. Le, Truong A. Bui, Vi H. Vo, Quang-Thinh Bui, My-Phuong Ngo, Trong N. Do, Thao P. Le, Phuc M. Nguyen, H. Nguyen-Xuan",
     "venue": "arXiv:2611.23456",
